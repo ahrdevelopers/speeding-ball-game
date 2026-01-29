@@ -1,0 +1,1387 @@
+{
+	"type": "View",
+	"props": {
+		"centerX": 0,
+		"width": 720,
+		"runtime": "PanelBaoXiang.js",
+		"height": 1280
+	},
+	"compId": 2,
+	"child": [{
+		"type": "Image",
+		"props": {
+			"y": 0,
+			"x": 0,
+			"width": 3000,
+			"skin": "UIRes/repeat/Image_repeat_03.png",
+			"name": "BG",
+			"height": 3000,
+			"centerY": -54,
+			"centerX": 0
+		},
+		"compId": 1059
+	}, {
+		"type": "Image",
+		"props": {
+			"x": 0,
+			"skin": "UIRes/repeat/Image_repeat_01.png",
+			"name": "BG",
+			"centerY": -154,
+			"centerX": 0,
+			"anchorY": 0.5,
+			"anchorX": 0.5
+		},
+		"compId": 1060,
+		"child": [{
+			"type": "Label",
+			"props": {
+				"text": "",
+				"centerY": -252,
+				"centerX": 2,
+				"fontSize": 50,
+				"color": "#ffffff",
+				"bold": true,
+				"stroke": 5,
+				"strokeColor": "#104b8e"
+			},
+			"compId": 1061
+		}, {
+			"type": "Image",
+			"props": {
+				"y": 723,
+				"visible": true,
+				"var": "btn_AD",
+				"skin": "UIRes/repeat/Button_repeat_03.png",
+				"name": "",
+				"centerX": 144
+			},
+			"compId": 1062,
+			"child": [{
+				"type": "Label",
+				"props": {
+					"x": 149,
+					"text": "+ 3",
+					"centerY": 2,
+					"anchorY": 0.5,
+					"anchorX": 0.5,
+				"fontSize": 50,
+				"color": "#ffffff",
+				"bold": true,
+				"stroke": 5,
+				"strokeColor": "#3c7c39"
+				},
+				"compId": 1063
+			}, {
+				"type": "Image",
+				"props": {
+					"x": 54,
+					"width": 44,
+					"skin": "UIRes/add/Image_add_10.png",
+					"name": "AD",
+					"height": 34,
+					"centerY": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 1064
+			}]
+		}, {
+			"type": "Image",
+			"props": {
+				"y": 723,
+				"visible": true,
+				"var": "btn_close",
+				"skin": "UIRes/repeat/Button_repeat_02.png",
+				"name": "",
+				"centerX": -156
+			},
+			"compId": 1065,
+			"child": [{
+				"type": "Label",
+				"props": {
+					"text": "NO, THANKS",
+					"centerY": 2,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5,
+				"fontSize": 35,
+				"color": "#ffffff",
+				"bold": true,
+				"stroke": 5,
+				"strokeColor": "#386f8e"
+				},
+				"compId": 1066
+			}]
+		}, {
+			"type": "Box",
+			"props": {
+				"width": 136,
+				"var": "BoxBtn1",
+				"height": 136,
+				"centerY": -100,
+				"centerX": -170
+			},
+			"compId": 1067,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "open",
+					"centerY": 0,
+					"centerX": 0
+				},
+				"compId": 1068,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Image_baoxiang_04.png",
+						"scaleY": 1,
+						"scaleX": 1,
+						"name": "Coin",
+						"centerY": 0,
+						"centerX": 0
+					},
+					"compId": 1069
+				}, {
+					"type": "Label",
+					"props": {
+						"valign": "middle",
+						"text": "X100",
+						"scaleY": 1,
+						"scaleX": 1,
+						"name": "num",
+						"font": "font02",
+						"centerY": 35,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5,
+						"align": "center"
+					},
+					"compId": 1070
+				}]
+			}, {
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "close",
+					"centerY": 0,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 1071,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Button_baoxiang_01.png",
+						"name": "ad",
+						"centerY": 2,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5
+					},
+					"compId": 1072,
+					"child": [{
+						"type": "Image",
+						"props": {
+							"skin": "UIRes/baoxiang/Image_baoxiang_02.png",
+							"label": "label",
+							"centerY": 42,
+							"centerX": 0,
+							"anchorY": 0.5,
+							"anchorX": 0.5
+						},
+						"compId": 1073
+					}]
+				}]
+			}]
+		}, {
+			"type": "Box",
+			"props": {
+				"width": 136,
+				"var": "BoxBtn2",
+				"name": "",
+				"height": 136,
+				"centerY": -100,
+				"centerX": 0
+			},
+			"compId": 1074,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "open",
+					"centerY": 0,
+					"centerX": 0
+				},
+				"compId": 1075,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Image_baoxiang_04.png",
+						"scaleY": 1,
+						"scaleX": 1,
+						"name": "Coin",
+						"centerY": 0,
+						"centerX": 0
+					},
+					"compId": 1076
+				}, {
+					"type": "Label",
+					"props": {
+						"valign": "middle",
+						"text": "X100",
+						"name": "num",
+						"font": "font02",
+						"centerY": 35,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5,
+						"align": "center"
+					},
+					"compId": 1077
+				}]
+			}, {
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "close",
+					"centerY": 0,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 1078,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Button_baoxiang_01.png",
+						"name": "ad",
+						"centerY": 2,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5
+					},
+					"compId": 1079,
+					"child": [{
+						"type": "Image",
+						"props": {
+							"skin": "UIRes/baoxiang/Image_baoxiang_02.png",
+							"label": "label",
+							"centerY": 42,
+							"centerX": 0
+						},
+						"compId": 1080
+					}]
+				}]
+			}]
+		}, {
+			"type": "Box",
+			"props": {
+				"width": 136,
+				"var": "BoxBtn3",
+				"name": "",
+				"height": 136,
+				"centerY": -100,
+				"centerX": 170
+			},
+			"compId": 1081,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "open",
+					"centerY": 0,
+					"centerX": 0
+				},
+				"compId": 1082,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Image_baoxiang_04.png",
+						"scaleY": 1,
+						"scaleX": 1,
+						"name": "Coin",
+						"centerY": 0,
+						"centerX": 0
+					},
+					"compId": 1083
+				}, {
+					"type": "Label",
+					"props": {
+						"width": 87,
+						"valign": "middle",
+						"text": "X150",
+						"name": "num",
+						"height": 60,
+						"font": "font02",
+						"centerY": 35,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5,
+						"align": "center"
+					},
+					"compId": 1084
+				}]
+			}, {
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "close",
+					"centerY": 0,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 1085,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Button_baoxiang_01.png",
+						"name": "ad",
+						"centerY": 2,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5
+					},
+					"compId": 1086,
+					"child": [{
+						"type": "Image",
+						"props": {
+							"skin": "UIRes/baoxiang/Image_baoxiang_02.png",
+							"label": "label",
+							"centerY": 42,
+							"centerX": 0
+						},
+						"compId": 1087
+					}]
+				}]
+			}]
+		}, {
+			"type": "Box",
+			"props": {
+				"width": 136,
+				"var": "BoxBtn4",
+				"name": "",
+				"height": 136,
+				"centerY": 65,
+				"centerX": -170
+			},
+			"compId": 1088,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "open",
+					"centerY": 0,
+					"centerX": 0
+				},
+				"compId": 1089,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Image_baoxiang_04.png",
+						"scaleY": 1,
+						"scaleX": 1,
+						"name": "Coin",
+						"centerY": 0,
+						"centerX": 0
+					},
+					"compId": 1090
+				}, {
+					"type": "Label",
+					"props": {
+						"width": 87,
+						"valign": "middle",
+						"text": "X150",
+						"name": "num",
+						"height": 60,
+						"font": "font02",
+						"centerY": 35,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5,
+						"align": "center"
+					},
+					"compId": 1091
+				}]
+			}, {
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "close",
+					"centerY": 0,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 1092,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Button_baoxiang_01.png",
+						"name": "ad",
+						"centerY": 2,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5
+					},
+					"compId": 1093,
+					"child": [{
+						"type": "Image",
+						"props": {
+							"skin": "UIRes/baoxiang/Image_baoxiang_02.png",
+							"label": "label",
+							"centerY": 42,
+							"centerX": 0
+						},
+						"compId": 1094
+					}]
+				}]
+			}]
+		}, {
+			"type": "Box",
+			"props": {
+				"width": 136,
+				"var": "BoxBtn5",
+				"name": "",
+				"height": 136,
+				"centerY": 65,
+				"centerX": 0
+			},
+			"compId": 1095,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "open",
+					"centerY": 0,
+					"centerX": 0
+				},
+				"compId": 1096,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Image_baoxiang_04.png",
+						"scaleY": 1,
+						"scaleX": 1,
+						"name": "Coin",
+						"centerY": 0,
+						"centerX": 0
+					},
+					"compId": 1097
+				}, {
+					"type": "Label",
+					"props": {
+						"width": 87,
+						"valign": "middle",
+						"text": "X150",
+						"name": "num",
+						"height": 60,
+						"font": "font02",
+						"centerY": 35,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5,
+						"align": "center"
+					},
+					"compId": 1098
+				}]
+			}, {
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "close",
+					"centerY": 0,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 1099,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Button_baoxiang_01.png",
+						"name": "ad",
+						"centerY": 2,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5
+					},
+					"compId": 1100,
+					"child": [{
+						"type": "Image",
+						"props": {
+							"skin": "UIRes/baoxiang/Image_baoxiang_02.png",
+							"label": "label",
+							"centerY": 42,
+							"centerX": 0
+						},
+						"compId": 1101
+					}]
+				}]
+			}]
+		}, {
+			"type": "Box",
+			"props": {
+				"width": 136,
+				"var": "BoxBtn6",
+				"name": "",
+				"height": 136,
+				"centerY": 65,
+				"centerX": 170
+			},
+			"compId": 1102,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "open",
+					"centerY": 0,
+					"centerX": 0
+				},
+				"compId": 1103,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Image_baoxiang_04.png",
+						"scaleY": 1,
+						"scaleX": 1,
+						"name": "Coin",
+						"centerY": 0,
+						"centerX": 0
+					},
+					"compId": 1104
+				}, {
+					"type": "Label",
+					"props": {
+						"width": 87,
+						"valign": "middle",
+						"text": "X150",
+						"name": "num",
+						"height": 60,
+						"font": "font02",
+						"centerY": 35,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5,
+						"align": "center"
+					},
+					"compId": 1105
+				}]
+			}, {
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "close",
+					"centerY": 0,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 1106,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Button_baoxiang_01.png",
+						"name": "ad",
+						"centerY": 2,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5
+					},
+					"compId": 1107,
+					"child": [{
+						"type": "Image",
+						"props": {
+							"skin": "UIRes/baoxiang/Image_baoxiang_02.png",
+							"label": "label",
+							"centerY": 42,
+							"centerX": 0
+						},
+						"compId": 1108
+					}]
+				}]
+			}]
+		}, {
+			"type": "Box",
+			"props": {
+				"width": 136,
+				"var": "BoxBtn7",
+				"name": "",
+				"height": 136,
+				"centerY": 230,
+				"centerX": -170
+			},
+			"compId": 1109,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "open",
+					"centerY": 0,
+					"centerX": 0
+				},
+				"compId": 1110,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Image_baoxiang_04.png",
+						"scaleY": 1,
+						"scaleX": 1,
+						"name": "Coin",
+						"centerY": 0,
+						"centerX": 0
+					},
+					"compId": 1111
+				}, {
+					"type": "Label",
+					"props": {
+						"width": 87,
+						"valign": "middle",
+						"text": "X150",
+						"name": "num",
+						"height": 60,
+						"font": "font02",
+						"centerY": 35,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5,
+						"align": "center"
+					},
+					"compId": 1112
+				}]
+			}, {
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "close",
+					"centerY": 0,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 1113,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Button_baoxiang_01.png",
+						"name": "ad",
+						"centerY": 2,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5
+					},
+					"compId": 1114,
+					"child": [{
+						"type": "Image",
+						"props": {
+							"skin": "UIRes/baoxiang/Image_baoxiang_02.png",
+							"label": "label",
+							"centerY": 42,
+							"centerX": 0
+						},
+						"compId": 1115
+					}]
+				}]
+			}]
+		}, {
+			"type": "Box",
+			"props": {
+				"width": 136,
+				"var": "BoxBtn8",
+				"name": "",
+				"height": 136,
+				"centerY": 230,
+				"centerX": 0
+			},
+			"compId": 1116,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "open",
+					"centerY": 0,
+					"centerX": 0
+				},
+				"compId": 1117,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Image_baoxiang_04.png",
+						"scaleY": 1,
+						"scaleX": 1,
+						"name": "Coin",
+						"centerY": 0,
+						"centerX": 0
+					},
+					"compId": 1118
+				}, {
+					"type": "Label",
+					"props": {
+						"width": 87,
+						"valign": "middle",
+						"text": "X150",
+						"name": "num",
+						"height": 60,
+						"font": "font02",
+						"centerY": 35,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5,
+						"align": "center"
+					},
+					"compId": 1119
+				}]
+			}, {
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "close",
+					"centerY": 0,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 1120,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Button_baoxiang_01.png",
+						"name": "ad",
+						"centerY": 2,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5
+					},
+					"compId": 1121,
+					"child": [{
+						"type": "Image",
+						"props": {
+							"skin": "UIRes/baoxiang/Image_baoxiang_02.png",
+							"label": "label",
+							"centerY": 42,
+							"centerX": 0
+						},
+						"compId": 1122
+					}]
+				}]
+			}]
+		}, {
+			"type": "Box",
+			"props": {
+				"width": 136,
+				"var": "BoxBtn9",
+				"name": "",
+				"height": 136,
+				"centerY": 230,
+				"centerX": 170
+			},
+			"compId": 1123,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "open",
+					"centerY": 0,
+					"centerX": 0
+				},
+				"compId": 1124,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Image_baoxiang_04.png",
+						"scaleY": 1,
+						"scaleX": 1,
+						"name": "Coin",
+						"centerY": 0,
+						"centerX": 0
+					},
+					"compId": 1125
+				}, {
+					"type": "Label",
+					"props": {
+						"width": 87,
+						"valign": "middle",
+						"text": "X150",
+						"name": "num",
+						"height": 60,
+						"font": "font02",
+						"centerY": 35,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5,
+						"align": "center"
+					},
+					"compId": 1126
+				}]
+			}, {
+				"type": "Image",
+				"props": {
+					"skin": "UIRes/repeat/Image_repeat_02.png",
+					"name": "close",
+					"centerY": 0,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 1127,
+				"child": [{
+					"type": "Image",
+					"props": {
+						"skin": "UIRes/baoxiang/Button_baoxiang_01.png",
+						"name": "ad",
+						"centerY": 2,
+						"centerX": 0,
+						"anchorY": 0.5,
+						"anchorX": 0.5
+					},
+					"compId": 1128,
+					"child": [{
+						"type": "Image",
+						"props": {
+							"skin": "UIRes/baoxiang/Image_baoxiang_02.png",
+							"label": "label",
+							"centerY": 42,
+							"centerX": 0
+						},
+						"compId": 1129
+					}]
+				}]
+			}]
+		}]
+	}],
+	"animations": [{
+		"nodes": [],
+		"name": "ani1",
+		"id": 1,
+		"frameRate": 24,
+		"action": 1
+	}, {
+		"nodes": [{
+			"target": 960,
+			"keyframes": {
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 960,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 960,
+					"key": "scaleY",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 960,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 960,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 960,
+					"key": "scaleX",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 960,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}, {
+			"target": 968,
+			"keyframes": {
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 968,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 968,
+					"key": "scaleY",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 968,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 968,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 968,
+					"key": "scaleX",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 968,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}, {
+			"target": 978,
+			"keyframes": {
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 978,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 978,
+					"key": "scaleY",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 978,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 978,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 978,
+					"key": "scaleX",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 978,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}, {
+			"target": 985,
+			"keyframes": {
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 985,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 985,
+					"key": "scaleY",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 985,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 985,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 985,
+					"key": "scaleX",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 985,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}, {
+			"target": 992,
+			"keyframes": {
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 992,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 992,
+					"key": "scaleY",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 992,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 992,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 992,
+					"key": "scaleX",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 992,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}, {
+			"target": 1002,
+			"keyframes": {
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1002,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1002,
+					"key": "scaleY",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1002,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1002,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1002,
+					"key": "scaleX",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1002,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}, {
+			"target": 1009,
+			"keyframes": {
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1009,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1009,
+					"key": "scaleY",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1009,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1009,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1009,
+					"key": "scaleX",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1009,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}, {
+			"target": 1016,
+			"keyframes": {
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1016,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1016,
+					"key": "scaleY",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1016,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1016,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1016,
+					"key": "scaleX",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1016,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}, {
+			"target": 768,
+			"keyframes": {
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 768,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 768,
+					"key": "scaleY",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 768,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 768,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 768,
+					"key": "scaleX",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 768,
+					"key": "scaleX",
+					"index": 20
+				}],
+				"centerX": [{
+					"value": 2,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 768,
+					"key": "centerX",
+					"index": 0
+				}]
+			}
+		}],
+		"name": "ani_close",
+		"id": 2,
+		"frameRate": 24,
+		"action": 0
+	}, {
+		"nodes": [{
+			"target": 1057,
+			"keyframes": {
+				"y": [{
+					"value": 388,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1057,
+					"key": "y",
+					"index": 0
+				}],
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1057,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.25,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1057,
+					"key": "scaleY",
+					"index": 4
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1057,
+					"key": "scaleY",
+					"index": 8
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1057,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.25,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1057,
+					"key": "scaleX",
+					"index": 4
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1057,
+					"key": "scaleX",
+					"index": 8
+				}],
+				"anchorY": [{
+					"value": 0.5,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1057,
+					"key": "anchorY",
+					"index": 0
+				}],
+				"anchorX": [{
+					"value": 0.5,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 1057,
+					"key": "anchorX",
+					"index": 0
+				}]
+			}
+		}],
+		"name": "ani7",
+		"id": 3,
+		"frameRate": 24,
+		"action": 0
+	}],
+	"loadList": ["UIRes/repeat/Image_repeat_03.png", "UIRes/repeat/Image_repeat_01.png", "UIRes/baoxiang/Image_baoxiang_01.png", "UIRes/repeat/Button_repeat_03.png", "UIRes/baoxiang/Image_baoxiang_03.png", "UIRes/add/Image_add_10.png", "UIRes/repeat/Button_repeat_02.png", "UIRes/add/Image_add_06.png", "UIRes/repeat/Image_repeat_02.png", "UIRes/baoxiang/Image_baoxiang_04.png", "UIRes/baoxiang/Button_baoxiang_01.png", "UIRes/baoxiang/Image_baoxiang_02.png"],
+	"loadList3D": []
+}

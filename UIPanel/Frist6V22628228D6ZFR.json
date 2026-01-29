@@ -1,0 +1,59 @@
+{
+	"type": "View",
+	"props": {
+		"centerX": 0,
+		"width": 720,
+		"runtime": "PanelFrist.js",
+		"height": 1280
+	},
+	"compId": 2,
+	"child": [{
+		"type": "Image",
+		"props": {
+			"skin": "First/Image_bg.jpg",
+			"centerY": 0,
+			"centerX": 0,
+			"anchorY": 0.5,
+			"anchorX": 0.5
+		},
+		"compId": 68
+	}, {
+		"type": "Image",
+		"props": {
+			"skin": "UIRes/loading/Image_loading_01.png",
+			"name": "loading01",
+			"height": 40,
+			"centerX": 0,
+			"bottom": 198
+		},
+		"compId": 26,
+		"child": [{
+			"type": "Image",
+			"props": {
+				"y": 0,
+				"x": 0,
+				"var": "loadingImg",
+				"skin": "UIRes/loading/Image_loading_02.png",
+				"sizeGrid": "0,301,0,57",
+				"height": 37,
+				"anchorX": 0
+			},
+			"compId": 27
+		}]
+	}, {
+		"type": "Label",
+		"props": {
+			"visible": false,
+			"text": "LOADING...",
+			"centerX": 0,
+			"bottom": 251,
+				"fontSize": 40,
+				"color": "#ffffff",
+				"bold": true,
+				"stroke": 5
+		},
+		"compId": 71
+	}],
+	"loadList": ["First/Image_bg.jpg", "UIRes/loading/Image_loading_01.png", "UIRes/loading/Image_loading_02.png", "UIRes/loading/Image_loading_03.png"],
+	"loadList3D": []
+}

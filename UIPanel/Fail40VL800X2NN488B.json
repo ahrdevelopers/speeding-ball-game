@@ -1,0 +1,247 @@
+{
+	"type": "View",
+	"props": {
+		"centerX": 0,
+		"width": 720,
+		"runtime": "PanelGameFail.js",
+		"height": 1280
+	},
+	"compId": 2,
+	"child": [{
+		"type": "Image",
+		"props": {
+			"width": 3000,
+			"skin": "UIRes/repeat/Image_repeat_03.png",
+			"height": 3000,
+			"centerY": -1,
+			"centerX": 0
+		},
+		"compId": 66
+	}, {
+		"type": "Box",
+		"props": {
+			"width": 720,
+			"var": "Fail",
+			"height": 1280,
+			"centerY": 0,
+			"centerX": 0,
+			"anchorY": 0.5,
+			"anchorX": 0.5
+		},
+		"compId": 61,
+		"child": [{
+			"type": "Box",
+			"props": {
+				"y": -1,
+				"x": 0,
+				"var": "Box"
+			},
+			"compId": 98
+		}, {
+			"type": "Image",
+			"props": {
+				"centerX": 0,
+				"var": "closeBtn",
+				"skin": "UIRes/repeat/Button_repeat_02.png",
+				"bottom": 409,
+				"anchorY": 0.5,
+				"anchorX": 0.5
+			},
+			"compId": 32,
+			"child": [{
+				"type": "Label",
+				"props": {
+					"text": "REPLAY",
+					"centerY": 3,
+					"centerX": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5,
+				"fontSize": 40,
+				"color": "#ffffff",
+				"bold": true,
+				"stroke": 5,
+				"strokeColor": "#386f8e"
+				},
+				"compId": 33
+			}]
+		}, {
+			"type": "Image",
+			"props": {
+				"visible": false,
+				"x": 492,
+				"var": "getBtn",
+				"skin": "UIRes/repeat/Button_repeat_03.png",
+				"bottom": 410,
+				"anchorY": 0.5,
+				"anchorX": 0.5
+			},
+			"compId": 29,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"x": 32,
+					"skin": "UIRes/add/Image_add_10.png",
+					"centerY": -1,
+					"anchorY": 0.5,
+					"anchorX": 0.5
+				},
+				"compId": 30
+			}, {
+				"type": "Label",
+				"props": {
+					"x": 117,
+					"width": 131,
+					"text": "SKIP",
+					"height": 28,
+					"centerY": 0,
+					"anchorY": 0.5,
+					"anchorX": 0.5,
+				"fontSize": 28,
+				"color": "#ffffff",
+				"bold": true,
+				"stroke": 5,
+				"strokeColor": "#3c7c39"
+				},
+				"compId": 31
+			}]
+		}, {
+			"type": "Image",
+			"props": {
+				"skin": "UIRes/fail/Image_fail_01.png",
+				"centerY": -40,
+				"centerX": 0
+			},
+			"compId": 78
+		}, {
+			"type": "Label",
+			"props": {
+				"y": 313,
+				"text": "LOSE",
+				"centerX": 0,
+				"fontSize": 50,
+				"color": "#ffffff",
+				"bold": true,
+				"stroke": 5,
+				"strokeColor": "#446992"
+			},
+			"compId": 97
+		}]
+	}],
+	"animations": [{
+		"nodes": [{
+			"target": 61,
+			"keyframes": {
+				"scaleY": [{
+					"value": 0,
+					"tweenMethod": "linearNone",
+					"tween": false,
+					"target": 61,
+					"label": null,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 0.5,
+					"tweenMethod": "backOut",
+					"tween": true,
+					"target": 61,
+					"label": null,
+					"key": "scaleY",
+					"index": 5
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 61,
+					"label": null,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 0,
+					"tweenMethod": "linearNone",
+					"tween": false,
+					"target": 61,
+					"label": null,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 0.5,
+					"tweenMethod": "backOut",
+					"tween": true,
+					"target": 61,
+					"label": null,
+					"key": "scaleX",
+					"index": 5
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 61,
+					"label": null,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}],
+		"name": "ani1",
+		"id": 1,
+		"frameRate": 24,
+		"action": 1
+	}, {
+		"nodes": [{
+			"target": 29,
+			"keyframes": {
+				"scaleY": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 29,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 29,
+					"key": "scaleY",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 29,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 29,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 1.1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 29,
+					"key": "scaleX",
+					"index": 10
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 29,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}],
+		"name": "ani2",
+		"id": 2,
+		"frameRate": 24,
+		"action": 2
+	}],
+	"loadList": ["UIRes/repeat/Image_repeat_03.png", "UIRes/repeat/Button_repeat_02.png", "UIRes/fail/Image_fail_02.png", "UIRes/repeat/Button_repeat_03.png", "UIRes/add/Image_add_10.png", "UIRes/fail/Image_fail_03.png", "UIRes/fail/Image_fail_01.png", "UIRes/fail/Image_fail_04.png"],
+	"loadList3D": []
+}

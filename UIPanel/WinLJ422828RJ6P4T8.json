@@ -1,0 +1,197 @@
+{
+	"type": "View",
+	"props": {
+		"centerX": 0,
+		"width": 720,
+		"runtime": "PanelGameWin.js",
+		"height": 1280
+	},
+	"compId": 2,
+	"child": [{
+		"type": "Image",
+		"props": {
+			"y": 0,
+			"x": 0,
+			"width": 3000,
+			"skin": "UIRes/repeat/Image_repeat_03.png",
+			"height": 3000,
+			"centerY": 0,
+			"centerX": 0
+		},
+		"compId": 196
+	}, {
+		"type": "Box",
+		"props": {
+			"y": 0,
+			"x": 0,
+			"width": 720,
+			"var": "Win",
+			"height": 1280,
+			"centerY": 0,
+			"centerX": 0,
+			"anchorY": 0.5,
+			"anchorX": 0.5
+		},
+		"compId": 197,
+		"child": [{
+			"type": "Box",
+			"props": {
+				"y": 0,
+				"x": 0,
+				"var": "Box"
+			},
+			"compId": 216
+		}, {
+			"type": "Image",
+			"props": {
+				"visible": false,
+				"var": "closeBtn",
+				"skin": "UIRes/repeat/Button_repeat_02.png",
+				"centerY": 206,
+				"centerX": -150
+			},
+			"compId": 198,
+			"child": [{
+				"type": "Label",
+				"props": {
+					"text": "NEXT",
+					"centerY": 3,
+					"centerX": 0,
+				"fontSize": 40,
+				"color": "#ffffff",
+				"bold": true,
+				"stroke": 5,
+				"strokeColor": "#386f8e"
+				},
+				"compId": 199
+			}]
+		}, {
+			"type": "Image",
+			"props": {
+				"visible": false,
+				"var": "getBtn",
+				"skin": "UIRes/repeat/Button_repeat_03.png",
+				"centerY": 206,
+				"centerX": 150
+			},
+			"compId": 200,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"x": 29,
+					"skin": "UIRes/add/Image_add_10.png",
+					"centerY": 0
+				},
+				"compId": 201
+			}, {
+				"type": "Label",
+				"props": {
+					"x": 115,
+					"text": "X 2",
+					"centerY": 3,
+				"fontSize": 50,
+				"color": "#ffffff",
+				"bold": true,
+				"stroke": 5,
+				"strokeColor": "#3c7c39"
+				},
+				"compId": 202
+			}]
+		}, {
+			"type": "Image",
+			"props": {
+				"visible": false,
+				"var": "Icon",
+				"skin": "UIRes/win/Image_win_01.png",
+				"centerY": -30,
+				"centerX": 0
+			},
+			"compId": 208,
+			"child": [{
+				"type": "Label",
+				"props": {
+					"var": "rewardGold",
+					"text": "5000",
+					"scaleY": 1,
+					"scaleX": 1,
+					"font": "font02",
+					"centerY": 42,
+					"centerX": 0
+				},
+				"compId": 205
+			}]
+		}, {
+			"type": "Label",
+			"props": {
+				"y": 341,
+				"visible": false,
+				"var": "shengli",
+				"text": "WIN",
+				"centerX": 0,
+				"fontSize": 50,
+				"color": "#ffffff",
+				"bold": true,
+				"stroke": 5,
+				"strokeColor": "#ad352d"
+			},
+			"compId": 217
+		}]
+	}],
+	"animations": [{
+		"nodes": [{
+			"target": 198,
+			"keyframes": {
+				"visible": [{
+					"value": true,
+					"tweenMethod": "linearNone",
+					"tween": false,
+					"target": 198,
+					"key": "visible",
+					"index": 0
+				}]
+			}
+		}, {
+			"target": 200,
+			"keyframes": {
+				"visible": [{
+					"value": true,
+					"tweenMethod": "linearNone",
+					"tween": false,
+					"target": 200,
+					"key": "visible",
+					"index": 0
+				}]
+			}
+		}, {
+			"target": 208,
+			"keyframes": {
+				"visible": [{
+					"value": true,
+					"tweenMethod": "linearNone",
+					"tween": false,
+					"target": 208,
+					"key": "visible",
+					"index": 0
+				}]
+			}
+		}, {
+			"target": 217,
+			"keyframes": {
+				"visible": [{
+					"value": true,
+					"tweenMethod": "linearNone",
+					"tween": false,
+					"target": 217,
+					"key": "visible",
+					"index": 0
+				}]
+			}
+		}],
+		"name": "ani1",
+		"id": 1,
+		"frameRate": 24,
+		"action": 0
+	}],
+	"loadList": ["UIRes/repeat/Image_repeat_03.png", "UIRes/repeat/Button_repeat_02.png", "UIRes/add/Image_add_06.png", "UIRes/repeat/Button_repeat_03.png", "UIRes/add/Image_add_10.png", "UIRes/win/Image_win_02.png", "UIRes/win/Image_win_01.png", "UIRes/win/Image_win_03.png"],
+	"loadList3D": []
+}
